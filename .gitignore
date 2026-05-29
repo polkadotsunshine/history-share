@@ -1,0 +1,14 @@
+# Rust
+/target
+/debug
+
+# Local sqlite testing
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# macOS
+.DS_Store
+
+# Visual Studio Code
+.vscode/*
